@@ -39,11 +39,11 @@ I'm [Leonardo](https://rifeli.dev). I'm a Brazilian Data Scientist.
 
 - [crespomanuela](https://github.com/crespomanuela) - Manuela Crespo
 
-- [Sadra138456](https://github.com/Sadra138456) - sadra cheraghi
-
 - [anjennlical](https://github.com/anjennlical) - Larissa Albuquerque
 
 - [Dvurechensky](https://github.com/Dvurechensky) - Dvurechensky
+
+- [shahidazam2020-oss](https://github.com/shahidazam2020-oss) - Shahid Azam
 
 
 #### ❤️ Recent Sponsors
