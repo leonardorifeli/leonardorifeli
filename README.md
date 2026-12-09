@@ -35,6 +35,8 @@ I'm [Leonardo](https://rifeli.dev). I'm a Brazilian Data Scientist.
 #### ❤️ Recent Followers
 
 
+- [Shai9](https://github.com/Shai9) - Shaki
+
 - [bahattinyunus](https://github.com/bahattinyunus) - Bahattin Yunus ÇETİN
 
 - [crespomanuela](https://github.com/crespomanuela) - Manuela Crespo
@@ -42,8 +44,6 @@ I'm [Leonardo](https://rifeli.dev). I'm a Brazilian Data Scientist.
 - [anjennlical](https://github.com/anjennlical) - Larissa Albuquerque
 
 - [Dvurechensky](https://github.com/Dvurechensky) - Dvurechensky
-
-- [shahidazam2020-oss](https://github.com/shahidazam2020-oss) - Shahid Azam
 
 
 #### ❤️ Recent Sponsors
