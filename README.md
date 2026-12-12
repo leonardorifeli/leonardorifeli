@@ -49,6 +49,7 @@ I'm [Leonardo](https://rifeli.dev). I'm a Brazilian Data Scientist.
 #### ❤️ Recent Sponsors
 
 
+- [GitHub](https://github.com/github) - GitHub
 
 Many thanks everyone! 🙏
 
