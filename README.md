@@ -35,9 +35,9 @@ I'm [Leonardo](https://rifeli.dev). I'm a Brazilian Data Scientist.
 #### ❤️ Recent Followers
 
 
-- [temptypo](https://github.com/temptypo) - typo
+- [engrshuvodas](https://github.com/engrshuvodas) - Engr Shuvo Das
 
-- [bahattinyunus](https://github.com/bahattinyunus) - Bahattin Yunus ÇETİN
+- [temptypo](https://github.com/temptypo) - typo
 
 - [Shai9](https://github.com/Shai9) - Shaki
 
